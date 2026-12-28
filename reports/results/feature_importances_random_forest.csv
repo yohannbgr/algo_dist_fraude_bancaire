@@ -1,0 +1,60 @@
+feature,importance
+housing_status = BA,0.17510085802991665
+device_os = windows,0.123794464608265
+current_address_months_count,0.06587630831848855
+credit_risk_score,0.05092496492868495
+prev_address_months_count_isnull,0.04894224405639127
+name_email_similarity,0.04364303782480233
+keep_alive_session,0.04279560383632016
+has_other_cards,0.03681402578661823
+income,0.035985126258974647
+proposed_credit_limit,0.03420533508968251
+phone_home_valid,0.029343003021659163
+customer_age,0.0261521331311286
+date_of_birth_distinct_emails_4w,0.024103178733423995
+housing_status = BE,0.023298426513130056
+bank_branch_count_8w,0.020157982031069128
+device_os = linux,0.016266255401661222
+device_distinct_emails_8w,0.014684970903882398
+device_os = other,0.014255641374181484
+prev_address_months_count,0.01344516267557474
+intended_balcon_amount_isnull,0.010877874745757085
+email_is_free,0.010625403650901304
+bank_months_count,0.010518785722097008
+velocity_4w,0.010358901197512378
+log_days_since_request,0.008941652680002354
+session_length_in_minutes,0.008880119054595544
+days_since_request,0.008718738784455594
+zip_count_4w,0.00852734305792272
+log_zip_count_4w,0.008266412928396655
+velocity_24h,0.008164255937757221
+velocity_ratio_6h_4w,0.007469314915957871
+velocity_6h,0.0074148079750635965
+housing_status = BC,0.0070944438488609275
+payment_type = AC,0.006564448607565574
+housing_status = BB,0.005904935841676517
+payment_type = AA,0.005470372965924677
+intended_balcon_amount,0.004578079310637712
+bank_months_count_isnull,0.00450725148384253
+device_os = macintosh,0.002926477392402786
+employment_status = CA,0.0025586104888079765
+employment_status = CB,0.0021300936238684877
+employment_status = CC,0.0015597646673505094
+phone_mobile_valid,0.0014263106852396568
+employment_status = CF,0.0013007124847917413
+foreign_request,0.00122227082042793
+payment_type = AB,0.001131148706076409
+payment_type = AD,0.0008312890619146724
+housing_status = BD,0.0005970320643266123
+employment_status = CD,0.0004008325085058252
+device_os = x11,0.00038158868881418866
+employment_status = CE,0.000316818064850946
+source = INTERNET,0.00020530588730001572
+source = TELEAPP,0.0001274093689370728
+session_length_in_minutes_isnull,8.826043333814816e-05
+housing_status = BF,6.099832878530867e-05
+current_address_months_count_isnull,4.589422549766689e-05
+employment_status = CG,1.3080788852219072e-05
+payment_type = AE,3.915173400822346e-06
+device_distinct_emails_8w_isnull,3.213037285625014e-07
+housing_status = BG,0.0

@@ -1,0 +1,23 @@
+# Données et modèles (trop volumineux, reproductibles avec le code)
+data/raw/*
+data/interim/*
+data/processed/*
+data/external/*
+models/*
+!**/.gitkeep
+
+# Essai de démonstration
+demo_run/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+
+*Zone.Identifier

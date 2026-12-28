@@ -1,0 +1,60 @@
+feature,importance
+has_other_cards,0.08057017354068063
+name_email_similarity,0.07369037207065025
+keep_alive_session,0.0714189044142626
+housing_status = BA,0.0710553895844794
+income,0.06861423568527626
+current_address_months_count,0.06396240543449129
+email_is_free,0.05167298303339148
+customer_age,0.0499999346044877
+bank_branch_count_8w,0.04799761349078949
+date_of_birth_distinct_emails_4w,0.04267084707570561
+credit_risk_score,0.041055039158617086
+device_distinct_emails_8w,0.03706204030814164
+velocity_4w,0.030036948414812723
+proposed_credit_limit,0.02849548890602279
+intended_balcon_amount_isnull,0.02568404691964589
+device_os = windows,0.02513518217225138
+bank_months_count,0.023411425659817207
+employment_status = CA,0.01731859147314283
+phone_home_valid,0.016856037048426753
+days_since_request,0.014611314313801176
+housing_status = BE,0.014129853111648386
+device_os = macintosh,0.013017721703335082
+prev_address_months_count_isnull,0.011241451492088335
+housing_status = BC,0.010433687049391573
+zip_count_4w,0.00995796864889975
+employment_status = CF,0.006208397686622445
+velocity_24h,0.006197615714325765
+payment_type = AC,0.006032667537491068
+employment_status = CC,0.005150170324084727
+device_os = linux,0.004537359068675814
+session_length_in_minutes,0.004309579063359475
+prev_address_months_count,0.003610496241660118
+foreign_request,0.0034300501452038776
+employment_status = CB,0.0027443188368484416
+intended_balcon_amount,0.002173840652433599
+phone_mobile_valid,0.0020694203410605177
+payment_type = AA,0.0019369995338783497
+bank_months_count_isnull,0.0019272517987878573
+log_zip_count_4w,0.0018822133303702873
+housing_status = BD,0.001855790622950179
+velocity_6h,0.001765334486328305
+velocity_ratio_6h_4w,0.0013826830234015149
+employment_status = CE,0.0010099116003532826
+payment_type = AB,0.0006014715312991966
+device_os = x11,0.0005218216362311503
+housing_status = BF,0.00033104467150300355
+device_os = other,0.00013463636888856096
+current_address_months_count_isnull,8.727046998515504e-05
+payment_type = AE,0.0
+payment_type = AD,0.0
+employment_status = CD,0.0
+source = TELEAPP,0.0
+source = INTERNET,0.0
+housing_status = BB,0.0
+housing_status = BG,0.0
+employment_status = CG,0.0
+log_days_since_request,0.0
+session_length_in_minutes_isnull,0.0
+device_distinct_emails_8w_isnull,0.0
