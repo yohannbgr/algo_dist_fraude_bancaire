@@ -1,7 +1,7 @@
 # Détection de fraude à l'ouverture de compte bancaire avec PySpark
 
 Projet du cours Algorithmes pour le Big Data (Master Informatique et Big Data, Université Paris 8).
-Auteur : Yohann Bogaert.
+Yohann Bogaert, Bademba Sangare.
 
 ## Contexte et objectif
 
