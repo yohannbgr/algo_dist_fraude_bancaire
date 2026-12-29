@@ -94,8 +94,8 @@ Jeu de test : 205 011 demandes (mois 6 et 7), dont 2 878 fraudes. Précision et 
 | Modèle | Rappel à 5 % de faux positifs | AUC-PR | AUC-ROC | F1 | Entraînement (s) |
 |---|---|---|---|---|---|
 | Baseline | 5,0 % | 0,014 | 0,500 | 0 | - |
-| Régression logistique | 50,9 % | 0,163 | 0,883 | 0,203 | 13 |
-| Forêt aléatoire | 48,2 % | 0,144 | 0,872 | 0,193 | 223 |
-| **GBT (retenu)** | **52,2 %** | **0,176** | **0,889** | **0,207** | 69 |
+| Régression logistique | 50,9 % | 0,163 | 0,883 | 0,203 | 10 |
+| Forêt aléatoire | 48,2 % | 0,144 | 0,872 | 0,193 | 173 |
+| **GBT (retenu)** | **52,2 %** | **0,176** | **0,889** | **0,207** | 52 |
 
 Analyse complète dans `reports/Rapport_Projet_BigData.pdf`.
